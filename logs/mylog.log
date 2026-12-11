@@ -8,3 +8,17 @@
 [INFO ] 2026-12-11 15:58:07.330 [main] AutomationtestingSteps - succesfully clicked on submit button to submit application
 [INFO ] 2026-12-11 15:58:07.519 [main] AutomationtestingSteps - successfully closed automationtesting browser
 [INFO ] 2026-12-11 15:58:07.731 [main] AutomationtestingSteps - ============================================================================
+[INFO ] 2026-12-11 21:40:57.494 [main] AutomationtestingSteps - user launched automationtesting browser successfully
+[INFO ] 2026-12-11 21:40:58.266 [main] AutomationtestingSteps - user entered an automationtesting url: 
+[INFO ] 2026-12-11 21:41:05.935 [main] AutomationtestingSteps - successfully clicked on Register hyperlink in header
+[INFO ] 2026-12-11 21:41:07.574 [main] AutomationtestingSteps - Successfully filled required field of register form
+[INFO ] 2026-12-11 21:41:07.577 [main] AutomationtestingSteps - succesfully clicked on submit button to submit application
+[INFO ] 2026-12-11 21:41:07.792 [main] AutomationtestingSteps - successfully closed automationtesting browser
+[INFO ] 2026-12-11 21:41:07.985 [main] AutomationtestingSteps - ============================================================================
+[INFO ] 2026-12-11 22:46:08.352 [main] AutomationtestingSteps - user launched automationtesting browser successfully
+[INFO ] 2026-12-11 22:46:08.732 [main] AutomationtestingSteps - user entered an automationtesting url: 
+[INFO ] 2026-12-11 22:46:15.960 [main] AutomationtestingSteps - successfully clicked on Register hyperlink in header
+[INFO ] 2026-12-11 22:46:17.427 [main] AutomationtestingSteps - Successfully filled required field of register form
+[INFO ] 2026-12-11 22:46:17.430 [main] AutomationtestingSteps - succesfully clicked on submit button to submit application
+[INFO ] 2026-12-11 22:46:17.648 [main] AutomationtestingSteps - successfully closed automationtesting browser
+[INFO ] 2026-12-11 22:46:17.953 [main] AutomationtestingSteps - ============================================================================
