@@ -14,16 +14,21 @@ import org.openqa.selenium.io.FileHandler;
 import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
+import org.apache.logging.log4j.*;
+
 
 import io.cucumber.messages.types.Scenario;
 
 public class BaseClass {
 	public WebDriver driver;
 
-	public BaseClass(WebDriver ldriver) {
-		driver = ldriver;
-		PageFactory.initElements(ldriver, this);
-	}
+	public static Logger log;
+	
+	
+	
+	
+	
+	
 
 	public void captureScreenshot(Scenario scenario) throws IOException {
 

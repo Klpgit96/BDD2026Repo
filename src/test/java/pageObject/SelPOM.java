@@ -31,7 +31,7 @@ public class SelPOM {
 
 	public SelPOM(WebDriver driver2) {
 		driver = driver2;
-		base = new BaseClass(driver);
+		//base = new BaseClass(driver);
 		dte = new Date();
 		PageFactory.initElements(driver2, this);
 	}

@@ -16,7 +16,7 @@ import io.cucumber.junit.CucumberOptions;
 		plugin= {"pretty","html:C:\\Users\\lppaw\\Desktop\\BDD2026\\BDD2016Project\\Report/htmlreport.html","json:C:\\Users\\lppaw\\Desktop\\BDD2026\\BDD2016Project\\Report/jsonReport.json"},
 		//plugin={"pretty","com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:target/"}
 		
-		tags="@calendorHandling" 
+		tags="@Regression" 
 		)
 
 

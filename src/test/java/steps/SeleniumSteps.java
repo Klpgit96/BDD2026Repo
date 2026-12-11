@@ -29,7 +29,7 @@ public class SeleniumSteps {
 	   driver = new EdgeDriver();
 	   driver.manage().window().maximize();
 	   sel = new SelPOM(driver);
-	   base= new BaseClass(driver);
+	  // base= new BaseClass(driver);
 		
 	}
 

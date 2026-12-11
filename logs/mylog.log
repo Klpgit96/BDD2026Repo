@@ -1,0 +1,10 @@
+[INFO ] 2026-12-11 15:57:07.484 [main] AutomationtestingSteps - user launched automationtesting browser successfully
+[INFO ] 2026-12-11 15:57:08.735 [main] AutomationtestingSteps - user entered an automationtesting url: 
+[INFO ] 2026-12-11 15:57:14.541 [main] AutomationtestingSteps - successfully clicked on Register hyperlink in header
+[INFO ] 2026-12-11 15:57:57.154 [main] AutomationtestingSteps - user launched automationtesting browser successfully
+[INFO ] 2026-12-11 15:57:57.539 [main] AutomationtestingSteps - user entered an automationtesting url: 
+[INFO ] 2026-12-11 15:58:05.321 [main] AutomationtestingSteps - successfully clicked on Register hyperlink in header
+[INFO ] 2026-12-11 15:58:07.330 [main] AutomationtestingSteps - Successfully filled required field of register form
+[INFO ] 2026-12-11 15:58:07.330 [main] AutomationtestingSteps - succesfully clicked on submit button to submit application
+[INFO ] 2026-12-11 15:58:07.519 [main] AutomationtestingSteps - successfully closed automationtesting browser
+[INFO ] 2026-12-11 15:58:07.731 [main] AutomationtestingSteps - ============================================================================
