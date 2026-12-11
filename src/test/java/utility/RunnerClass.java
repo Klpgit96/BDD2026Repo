@@ -9,7 +9,7 @@ import io.cucumber.junit.CucumberOptions;
 @RunWith(Cucumber.class)
 @CucumberOptions(
 		features=".//FeatureFile/selenium.feature",
-	//secong commit
+		//second commit
 		glue= "steps", 	
 		dryRun=false,
 		monochrome=false,
